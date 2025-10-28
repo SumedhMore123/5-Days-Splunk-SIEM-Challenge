@@ -1,0 +1,26 @@
+# Ignore OS/system files
+.DS_Store
+Thumbs.db
+
+# Ignore Python caches (if you used scripts)
+__pycache__/
+*.pyc
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*.swp
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+
+# Ignore archive files
+*.zip
+*.tar
+*.gz
+
+# Ignore screenshots folder if large or not needed
+screenshots/
